@@ -103,4 +103,5 @@ codesign | Optional, improves UX for distribution
 
 
 <hr>
-<p>Let me know if you want a script to automate <code inline="">xattr</code> removal and launching for test builds.</p></body></html>
+But only use **open OpenSpace.app** after removing the quarantine flag and launching once via GUI or right-click → Open.
+</body></html>
